@@ -1,0 +1,14 @@
+# Install depedencies
+pip install -r requirements.txt
+
+# Menjalankan skrip
+python main.py
+
+# Menjalankan unit test
+pytest tests/
+
+# Menjalankan test coverage
+pytest --cov=utils tests/
+
+# Google Sheets URL
+#(none, only .csv is used)
